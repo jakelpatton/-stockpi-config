@@ -1,71 +1,71 @@
 {
-  "as_of": "2026-12-04",
-  "generated_at": "2026-12-05T03:40:37Z",
+  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T07:45:08Z",
   "source": "Public daily ETF market data",
   "methodology": "Rules-based 5D + 1M trend and 5D relative strength vs SPY; not analyst consensus.",
   "market_outlook": "CAUTIOUS",
   "benchmark": {
     "symbol": "SPY",
-    "close": 728.08,
-    "day_pct": -1.5,
-    "week_pct": -0.03,
-    "month_pct": -0.67
+    "close": 721.14,
+    "day_pct": -0.95,
+    "week_pct": -1.61,
+    "month_pct": -1.92
   },
   "leadership": [
-    "Industrials",
-    "Semiconductors"
+    "Utilities",
+    "Communication Services"
   ],
   "caution": [
-    "Financials",
+    "Semiconductors",
     "Technology"
   ],
-  "summary": "Leadership: Industrials and Semiconductors. Caution: Financials and Technology. SPY is -0.0% over 5D and -0.7% over 1M.",
+  "summary": "Leadership: Utilities and Communication Services. Caution: Semiconductors and Technology. SPY is -1.6% over 5D and -1.9% over 1M.",
   "sectors": [
     {
       "symbol": "SOXX",
       "name": "Semiconductors",
       "theme": "AI chips & semiconductor equipment",
-      "close": 137.6,
-      "day_pct": -6.59,
-      "week_pct": 2.63,
-      "month_pct": 4.32,
-      "relative_5d_pct": 2.67,
-      "score": 3,
-      "outlook": "STRONG"
+      "close": 131.86,
+      "day_pct": -4.17,
+      "week_pct": -4.39,
+      "month_pct": -3.42,
+      "relative_5d_pct": -2.78,
+      "score": -3,
+      "outlook": "WEAK"
     },
     {
       "symbol": "XLK",
       "name": "Technology",
       "theme": "Large-cap technology",
-      "close": 160.81,
-      "day_pct": -3.76,
-      "week_pct": 0.41,
-      "month_pct": -0.97,
-      "relative_5d_pct": 0.45,
-      "score": 0,
-      "outlook": "NEUTRAL"
+      "close": 157.23,
+      "day_pct": -2.23,
+      "week_pct": -2.85,
+      "month_pct": -4.56,
+      "relative_5d_pct": -1.25,
+      "score": -3,
+      "outlook": "WEAK"
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
       "theme": "Power, equipment & automation",
-      "close": 170.65,
-      "day_pct": -0.96,
-      "week_pct": 3.07,
-      "month_pct": 5.03,
-      "relative_5d_pct": 3.11,
-      "score": 3,
-      "outlook": "STRONG"
+      "close": 166.91,
+      "day_pct": -2.19,
+      "week_pct": -0.02,
+      "month_pct": 2.61,
+      "relative_5d_pct": 1.58,
+      "score": 2,
+      "outlook": "POSITIVE"
     },
     {
       "symbol": "XLU",
       "name": "Utilities",
       "theme": "Grid & power demand",
-      "close": 44.41,
-      "day_pct": -0.54,
-      "week_pct": 1.55,
-      "month_pct": 2.56,
-      "relative_5d_pct": 1.59,
+      "close": 44.16,
+      "day_pct": -0.56,
+      "week_pct": 1.38,
+      "month_pct": 2.39,
+      "relative_5d_pct": 2.98,
       "score": 3,
       "outlook": "STRONG"
     },
@@ -73,23 +73,23 @@
       "symbol": "XLE",
       "name": "Energy",
       "theme": "Oil, gas & power feedstock",
-      "close": 62.91,
-      "day_pct": 0.13,
-      "week_pct": 2.01,
-      "month_pct": 2.08,
+      "close": 62.49,
+      "day_pct": -0.67,
+      "week_pct": 0.43,
+      "month_pct": 1.41,
       "relative_5d_pct": 2.04,
-      "score": 3,
-      "outlook": "STRONG"
+      "score": 1,
+      "outlook": "POSITIVE"
     },
     {
       "symbol": "XLC",
       "name": "Communication Services",
       "theme": "Digital platforms & connectivity",
-      "close": 108.03,
-      "day_pct": -0.55,
-      "week_pct": 0.51,
-      "month_pct": 3.54,
-      "relative_5d_pct": 0.54,
+      "close": 109.91,
+      "day_pct": 1.74,
+      "week_pct": 0.59,
+      "month_pct": 4.89,
+      "relative_5d_pct": 2.2,
       "score": 3,
       "outlook": "STRONG"
     },
@@ -97,13 +97,13 @@
       "symbol": "XLF",
       "name": "Financials",
       "theme": "Financial conditions",
-      "close": 56.45,
-      "day_pct": -0.27,
-      "week_pct": -1.24,
-      "month_pct": -1.83,
-      "relative_5d_pct": -1.21,
-      "score": -3,
-      "outlook": "WEAK"
+      "close": 56.25,
+      "day_pct": -0.35,
+      "week_pct": -1.09,
+      "month_pct": -1.59,
+      "relative_5d_pct": 0.52,
+      "score": -1,
+      "outlook": "CAUTIOUS"
     }
   ]
 }
