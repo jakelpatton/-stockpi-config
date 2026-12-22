@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-17",
-  "generated_at": "2026-12-19T01:24:04Z",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-22T03:21:51Z",
   "source": "Public daily ETF market data",
   "methodology": "Rules-based 5D + 1M trend and 5D relative strength vs SPY; not analyst consensus.",
   "market_outlook": "POSITIVE",
   "benchmark": {
     "symbol": "SPY",
-    "close": 719.14,
-    "day_pct": 3.3,
-    "week_pct": 2.22,
-    "month_pct": -1.51
+    "close": 731.48,
+    "day_pct": 0.56,
+    "week_pct": 4.88,
+    "month_pct": 6.04
   },
   "leadership": [
     "Semiconductors",
     "Technology"
   ],
   "caution": [
-    "Energy",
+    "Utilities",
     "Financials"
   ],
-  "summary": "Leadership: Semiconductors and Technology. Caution: Energy and Financials. SPY is +2.2% over 5D and -1.5% over 1M.",
+  "summary": "Leadership: Semiconductors and Technology. Caution: Utilities and Financials. SPY is +4.9% over 5D and +6.0% over 1M.",
   "sectors": [
     {
       "symbol": "SOXX",
       "name": "Semiconductors",
       "theme": "AI chips & semiconductor equipment",
-      "close": 148.78,
-      "day_pct": 8.73,
-      "week_pct": 15.57,
-      "month_pct": 4.89,
-      "relative_5d_pct": 13.34,
+      "close": 147.52,
+      "day_pct": -0.82,
+      "week_pct": 14.04,
+      "month_pct": 19.55,
+      "relative_5d_pct": 9.16,
       "score": 3,
       "outlook": "STRONG"
     },
@@ -37,73 +37,73 @@
       "symbol": "XLK",
       "name": "Technology",
       "theme": "Large-cap technology",
-      "close": 165.48,
-      "day_pct": 5.71,
-      "week_pct": 7.32,
-      "month_pct": 1.02,
-      "relative_5d_pct": 5.09,
-      "score": 2,
-      "outlook": "POSITIVE"
+      "close": 168.59,
+      "day_pct": 0.19,
+      "week_pct": 10.05,
+      "month_pct": 13.14,
+      "relative_5d_pct": 5.17,
+      "score": 3,
+      "outlook": "STRONG"
     },
     {
       "symbol": "XLI",
       "name": "Industrials",
       "theme": "Power, equipment & automation",
-      "close": 163.64,
-      "day_pct": 2.2,
-      "week_pct": 0.73,
-      "month_pct": -0.62,
-      "relative_5d_pct": -1.5,
-      "score": 0,
-      "outlook": "NEUTRAL"
+      "close": 166.75,
+      "day_pct": 0.46,
+      "week_pct": 2.84,
+      "month_pct": 6.64,
+      "relative_5d_pct": -2.05,
+      "score": 1,
+      "outlook": "POSITIVE"
     },
     {
       "symbol": "XLU",
       "name": "Utilities",
       "theme": "Grid & power demand",
-      "close": 42.72,
-      "day_pct": 1.81,
-      "week_pct": -0.37,
-      "month_pct": -1.91,
-      "relative_5d_pct": -2.6,
-      "score": -2,
-      "outlook": "CAUTIOUS"
+      "close": 42.84,
+      "day_pct": -0.3,
+      "week_pct": 1.64,
+      "month_pct": 0.35,
+      "relative_5d_pct": -3.25,
+      "score": 0,
+      "outlook": "NEUTRAL"
     },
     {
       "symbol": "XLE",
       "name": "Energy",
       "theme": "Oil, gas & power feedstock",
-      "close": 58.69,
-      "day_pct": 2.62,
-      "week_pct": -5.02,
-      "month_pct": -4.24,
-      "relative_5d_pct": -7.24,
-      "score": -3,
-      "outlook": "WEAK"
+      "close": 60.55,
+      "day_pct": 0.83,
+      "week_pct": 3.89,
+      "month_pct": 0.07,
+      "relative_5d_pct": -0.99,
+      "score": 0,
+      "outlook": "NEUTRAL"
     },
     {
       "symbol": "XLC",
       "name": "Communication Services",
       "theme": "Digital platforms & connectivity",
-      "close": 111.12,
-      "day_pct": 2.13,
-      "week_pct": 1.45,
-      "month_pct": 5.25,
-      "relative_5d_pct": -0.77,
-      "score": 1,
-      "outlook": "POSITIVE"
+      "close": 115.23,
+      "day_pct": 1.09,
+      "week_pct": 5.86,
+      "month_pct": 15.2,
+      "relative_5d_pct": 0.98,
+      "score": 3,
+      "outlook": "STRONG"
     },
     {
       "symbol": "XLF",
       "name": "Financials",
       "theme": "Financial conditions",
-      "close": 54.25,
-      "day_pct": 2.03,
-      "week_pct": -0.77,
-      "month_pct": -3.85,
-      "relative_5d_pct": -2.99,
-      "score": -3,
-      "outlook": "WEAK"
+      "close": 54.95,
+      "day_pct": 0.07,
+      "week_pct": 2.4,
+      "month_pct": 0.7,
+      "relative_5d_pct": -2.48,
+      "score": 0,
+      "outlook": "NEUTRAL"
     }
   ]
 }
