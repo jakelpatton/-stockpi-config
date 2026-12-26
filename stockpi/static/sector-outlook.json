@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-25T02:38:51Z",
+  "generated_at": "2026-12-26T02:24:56Z",
   "source": "Public daily ETF market data",
   "methodology": "Rules-based 5D + 1M trend and 5D relative strength vs SPY; not analyst consensus.",
   "market_outlook": "POSITIVE",
